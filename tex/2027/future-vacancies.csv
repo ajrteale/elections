@@ -1,6 +1,4 @@
 Polling,Council,ID,Ward,ID,Defending,Outgoing councillor,Cause,Remarks,Prev results,C cand,Lab cand,LD cand,Grn cand,RUK cand,SNP/PC cand,Other cand
-2026-12-03,Gosport,219,Hardway,23381,LD,Kirsty Cox,Resignation,,andrewteale.me.uk/itrx,Darren Huggins,Daniel Mower,Lesley Carr,Miles Plested,Terry McGregor,,Justin Waldron (Restore Britain)
-2026-12-03,Oldham,42,Royton N,23795,C,Lewis Quigg,Resignation,,andrewteale.me.uk/ic4x,Christine Adams,Mike Gill,Keith Pendlebury,Stephanie Beverley,Patrick Maher,,Ian Lomas (Restore Britain)
 2026-12-08,Pembs,419,Pembroke Dock C,22912,Lab,Joshua Beynon,Resignation,,andrewteale.me.uk/ilbx,Claire Francis-Boswell,Stephen O'Connor,,,Ray Roberts,,Terence Jones (Restore Britain)
 2026-12-10,Bolton,33,Westhoughton S,23984,Lab,David Chadwick,Death,,andrewteale.me.uk/i29x,Colin Higson,Victoria Whittle,David Wilkinson,Azad Ahmad,Martin Tighe,,"Jack Speight (Westhoughton First Inds), Jud Valentine (Restore Britain)"
 2026-12-10,Dacorum,227,Tring C,3105,LD,Carole Weston,Disqualification,Non-attendance,andrewteale.me.uk/id4c,Julia Raven,,Christopher Townsend,Rose Sheridan,Jeanette Rowley,,
@@ -12,14 +10,15 @@ Polling,Council,ID,Ward,ID,Defending,Outgoing councillor,Cause,Remarks,Prev resu
 2026-12-10,Redcar/Cleveland,80,Hutton,20670,LD,Graham Jeffery,Resignation,,andrewteale.me.uk/in8u,Nick Fardon,Alison Suthers,Don Thynne,,Shankar Katekhaye,,"Robin King (Ind), Kate Mann (Restore Britain)"
 2026-12-10,Sefton,46,Netherton N,25471,Lab,Helen Duerden,Death,,andrewteale.me.uk/i4nz,Katie Burgess,Finvola Dunphy,,,David Watson,,"Amber-Page Moss (Ind), Conor O'Neill (TUSC), Ian Smith (Ind)"
 2026-12-10,Southend-on-Sea,71,Leigh,1489,Grn,Stuart Allen,Resignation,,andrewteale.me.uk/ienb,Paul Gilson,Lydia Hyde,Stephen Cummins,Simon Gittus,Frank Bird,,"Rio Holder (Restore Britain), Jason Pilley (Moon and Serpent), Tyler Tobin (Confelicity)"
-2026-12-15,Rhondda Cynon Taf,409,Pentre,22424,Lab,Georgina Williams,Disqualification,Non-attendance,andrewteale.me.uk/itvw,,,,,,,
-2026-12-17,Amber Valley,163,Alport/SW Parishes,23830,C,Jane Orton,Resignation,,andrewteale.me.uk/ie5x,,,,,,,
-2026-12-17,N Herts,230,Royston Palace,24856,Lab,Sarah Lucas,Resignation,,andrewteale.me.uk/ih3y,,,,,,,
-2026-12-17,Staffs CC,398,Brewood,25617,RUK,Chris Large,Resignation,,andrewteale.me.uk/iktz,,,,,,,
+2026-12-15,Rhondda Cynon Taf,409,Pentre,22424,Lab,Georgina Williams,Disqualification,Non-attendance,andrewteale.me.uk/itvw,Cerys Walker,James Watts-Rees,,,Ioan Mathias,Larraine Gimson Jones,
+2026-12-17,Amber Valley,163,Alport/SW Parishes,23830,C,Jane Orton,Resignation,,andrewteale.me.uk/ie5x,David Coates,Mary Dwyer,Michael Heap,Rachael Hatchett,Juliette Stevens,,"Rob Marshall (Derbys Community Party), Edward Oakenfull (Restore Britian)"
+2026-12-17,N Herts,230,Royston Palace,24856,Lab,Sarah Lucas,Resignation,,andrewteale.me.uk/ih3y,Callum Bartram-Bell,Jack Risbridger,Alex Prosser-Snelling,Ruby Clachan,Harrison Edwards,,Neil Almond (Restore Britain)
+2026-12-17,Staffs CC,398,Brewood,25617,RUK,Chris Large,Resignation,,andrewteale.me.uk/iktz,Mark Sutton,Jan Jeffries,Mark Middleton,,Jordan Turnock,,
 2027-01-12,NE Lincs,112,Sidney Sussex,3000,Lab,Janet Haggis,Death,,andrewteale.me.uk/i60c,,,,,,,
+2027-01-14,Bradford,64,Clayton/Fairweather Grn,25977,RUK,Daniel Devaney,Disqualification,Non-attendance,andrewteale.me.uk/ig4z,,,,,,,
 2027-01-21,Scottish Borders,433,Leaderdale/Melrose,10624,SNP,John Patonday,Death,,andrewteale.me.uk/i70k,,,,,,,
-,Bradford,64,Clayton/Fairweather Grn,25977,RUK,Daniel Devaney,Disqualification,Non-attendance,andrewteale.me.uk/ig4z,,,,,,,
 ,Dorset,463,Bridport,20970,LD,Bridget Bolwell,Death,,andrewteale.me.uk/irjv,,,,,,,
+,E Lindsey,268,Trinity,17204,Lab,Ros Jackson,Death,,andrewteale.me.uk/im2r,,,,,,,
 ,Elmbridge,338,Weybridge St George's Hill,18076,WStGI,Peter Harman,Death,,andrewteale.me.uk/i1vs,,,,,,,
 ,Great Yarmouth,276,Magdalen,7274,Lab,Trevor Wainwright,Death,,andrewteale.me.uk/iqyg,,,,,,,
 ,Hackney,7,Hackney Wick,12957,Grn,Jam Anker,Resignation,,andrewteale.me.uk/ix5m,,,,,,,
@@ -29,3 +28,4 @@ Polling,Council,ID,Ward,ID,Defending,Outgoing councillor,Cause,Remarks,Prev resu
 ,W Lancs,258,Up Holland,24240,Lab,Gaynar Owen,Death,,andrewteale.me.uk/iujy,,,,,,,
 ,Waverley,347,Western Commons,24076,C,James Staunton,Resignation,,andrewteale.me.uk/ivdy,,,,,,,
 ,Woking,348,Hoe Valley,17732,LD,Thomas Bonsundy-O'Bryan,Resignation,,andrewteale.me.uk/imks,,,,,,,
+,Worcester,368,St Peter's Parish,25019,Grn,Elena Round,Resignation,,andrewteale.me.uk/if8y,,,,,,,
